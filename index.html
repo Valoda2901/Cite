@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мой сайт в синем стиле</title>
+  <style>
+    /* Сброс стандартных отступов и базовые настройки */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #000;
+      color: #3498db; /* Ярко-синий текст */
+      line-height: 1.7;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+      padding: 1.5rem;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      color: #1abc9c; /* Акцентный бирюзовый для заголовка */
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      color: #3498db;
+      opacity: 0.9;
+    }
+
+    .description {
+      max-width: 900px;
+      margin: 0 auto;
+      background-color: #111;
+      padding: 2.5rem;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(52, 152, 219, 0.2);
+      text-align: justify;
+    }
+
+    .description p {
+      margin-bottom: 1.2rem;
+    }
+
+    .description h2 {
+      color: #1abc9c;
+      margin: 1.5rem 0 1rem;
+      font-size: 1.6rem;
+    }
+
+    footer {
+      margin-top: auto;
+      text-align: center;
+      padding: 1.8rem;
+      color: #3498db;
+      font-size: 0.95rem;
+      opacity: 0.8;
+    }
+
+    /* Адаптивность для мобильных */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+      .description {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Добро пожаловать в цифровой мир</h1>
+    <p class="subtitle">Где технологии встречаются с воображением</p>
+  </header>
+
+  <main class="description">
+    <p>
+      Этот сайт — пример того, как можно создать чёткую и стильную веб-страницу, используя только HTML и CSS. Мы выбрали тёмную тему не просто ради эстетики: чёрный фон снижает нагрузку на глаза при длительной работе и подчёркивает современный, технологичный образ проекта.
+    </p>
+
+    <p>
+      Синий цвет, используемый для текста, символизирует доверие, стабильность и интеллект. Он отлично сочетается с чёрным фоном и обеспечивает хорошую читаемость без излишней яркости, которая могла бы утомлять зрение.
+    </p>
+
+    <h2>Почему именно тёмная тема?</h2>
+    <p>
+      Тёмные интерфейсы стали популярны не только в приложениях для разработчиков, но и в медиаплатформах, таких как YouTube, Netflix и даже в операционных системах. Они уменьшают энергопотребление на OLED-экранах и создают глубокий, «кинематографичный» визуальный эффект.
+    </p>
+
+    <h2>Простота — ключ к эффективности</h2>
+    <p>
+      Данный сайт не использует JavaScript, фреймворки или внешние зависимости. Всё, что вы видите, построено на базовых возможностях HTML5 и CSS3. Это делает его быстрым, безопасным и легко поддерживаемым — идеально подходит для личных проектов, резюме или мини-лендингов.
+    </p>
+    
+  </main>
+
+  <footer>
+    &copy; 2025 Мой сайт в синем стиле. Создано с любовью и HTML.
+  </footer>
+
+</body>
+</html>
